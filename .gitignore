@@ -69,3 +69,13 @@ scripts/curl.fish
 tests/string
 tests/config
 tests/ech-log/
+
+# Local build/test artifacts
+/build-docs/logs/
+/build-docs/test-output.txt
+/http-perf/build/
+/http-perf/results/
+/http-perf/.clangd
+
+# Keep the http-perf Makefile despite the generic Makefile rule above
+!http-perf/Makefile
